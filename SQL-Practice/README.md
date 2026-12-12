@@ -22,8 +22,8 @@ To develop strong SQL skills for database testing, backend validation and softwa
 
 ## Tools
 - Oracle SQL
-- SQL Developer
-- MySQL (where applicable)
+- MySQL Server
+- SQL Plus
 
 ## Project Status
 Continuously updating with practical SQL queries and exercises.
