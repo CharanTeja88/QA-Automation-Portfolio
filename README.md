@@ -7,10 +7,10 @@ I am an aspiring **Software Test Engineer** with a strong interest in Manual Tes
 ## About Me
 
 - **Role:** Aspiring Software Test Engineer
-- **Education:** B.Sc. Botany and Diploma in Agriculture
+- **Education:** B.Sc. Botany 
 - **Career Focus:** Manual Testing and Automation Testing
-- **Technical Skills:** Java, Selenium WebDriver, Postman, SQL
-- **Testing Knowledge:** Functional Testing, Regression Testing, Smoke Testing, Sanity Testing, API Testing and Database Testing
+- **Technical Skills:** Manual Testing, Java, Selenium WebDriver, Postman, SQL
+- **Testing Knowledge:** Functional Testing, Regression Testing, User Acceptance Testing, Smoke Testing, Sanity Testing, API Testing and Database Testing
 
 ## Technical Skills
 
