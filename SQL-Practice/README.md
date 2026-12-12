@@ -12,7 +12,9 @@ This section contains my SQL practice queries and database validation exercises 
 - Subqueries
 - Constraints
 - Data Manipulation Language (DML)
-- Advanced SQL
+- Data Definition Language (DDL)
+- Data Control Language (DCL)
+- Transaction Control Language (TCL)
 - SQL Queries for Database Testing
 
 ## Objective
